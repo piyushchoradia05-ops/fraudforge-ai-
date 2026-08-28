@@ -1,0 +1,6 @@
+{
+  "name": "FraudForge AI",
+  "description": "Real-time intelligence that detects credit card fraud before it becomes damage with ensemble ML, adaptive profiling, fraud rings, and explainable AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
